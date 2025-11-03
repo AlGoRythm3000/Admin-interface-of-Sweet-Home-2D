@@ -1,0 +1,2 @@
+sl3|Buanderie|Sèche-linge|3|2 
+lit|Chambre|Lit|1|1 
